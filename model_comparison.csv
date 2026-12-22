@@ -1,0 +1,5 @@
+Model,Threshold,Precision,Recall,F1,ROC-AUC,Avg Precision
+LogReg,0.5,0.659,0.559,0.605,0.842,0.635
+LogReg,0.3,0.52,0.757,0.617,0.842,0.635
+XGBoost,0.5,0.668,0.527,0.589,0.846,0.663
+XGBoost,0.3,0.526,0.767,0.624,0.846,0.663
